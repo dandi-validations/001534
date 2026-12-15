@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 2773
+By severity:
+  ERROR: 1044
+  WARNING: 1613
+  INFO: 116
+By validator:
+  nwbinspector: 1613
+  pynwb: 1044
+  dandi: 116
+By standard:
+  N/A: 1613
+  NWB: 1044
+  DANDI-LAYOUT: 116
